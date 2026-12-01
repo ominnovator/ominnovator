@@ -73,8 +73,8 @@ I'm an Electronics & Telecommunication engineering student at **Vishwakarma Inst
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ominnovator&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ominnovator&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages on GitHub" />
+[![GitHub followers](https://img.shields.io/github/followers/ominnovator?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=58A6FF)](https://github.com/ominnovator?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/ominnovator?affiliations=OWNER&label=Stars&style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=58A6FF)](https://github.com/ominnovator?tab=repositories)
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=ominnovator&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
